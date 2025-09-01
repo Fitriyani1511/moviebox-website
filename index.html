@@ -1,0 +1,333 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Navigation</title>
+    <style>
+        /* Basic Page Styling */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            scroll-behavior: smooth; /* Smooth scrolling effect */
+            background: linear-gradient(to right, #000, #111, #222);
+            color: white;
+        }
+
+        /* Navigation Bar */
+        .navbar {
+            background-color: #333;
+            padding: 10px 0;
+            text-align: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            left: 0;
+            box-shadow: 0 0 15px red;
+        }
+
+        .navbar a {
+            color: white;
+            text-decoration: none;
+            padding: 14px 20px;
+            display: inline-block;
+        }
+
+        .navbar a:hover {
+            background-color: #575757;
+        }
+
+        /* Sections */
+        section {
+            padding: 100px;
+            height: 100vh; /* Full screen height */
+            text-align: center;
+        }
+
+        #home { background-color: rgba(0,0,255,0.6); }
+        #about { background-color: rgba(255,0,0,0.6); }
+        #services { background-color: rgba(255,255,0,0.6); color: black; }
+        #reviews { background-color: rgba(0,128,0,0.6); }
+        #new_release { background-color: rgba(255,0,255,0.6); }
+        #profile { background-color: rgba(0,255,255,0.6); color: black; }
+
+        /* Add space for fixed navbar */
+        .spacer {
+            height: 50px;
+        }
+
+        /* Extra styling */
+        img {
+            width: 230px;
+            border-radius: 15px;
+            box-shadow: 0 0 15px gold;
+            margin: 20px;
+        }
+
+        video {
+            width: 100px;
+            border-radius: 15px;
+            box-shadow: 0 0 20px red;
+        }
+		
+		.video-grid {
+    display: grid;
+	grid-template-columns: repeat(4, 1fr);
+    gap: 5px;
+    justify-items: center;
+    margin-top: 20px;
+        }
+
+.video-grid video {
+    width: 100%;
+    max-width: 400px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px gold;
+        }
+
+
+        marquee {
+            font-size: 20px;
+            color: yellow;
+            text-shadow: 2px 2px 8px red;
+            margin: 20px 0;
+        }
+		
+		.review-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    margin-top: 20px;
+    justify-items: center;
+}
+
+
+.review-card p {
+    font-size: 14px;
+    color: #fff;
+}
+
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 2 per row */
+    gap: 10px;
+    margin-top: 20px;
+    justify-items: center;
+}
+
+.info-card p {
+    font-size: 14px;
+    color: #fff;
+}
+
+.profile-form {
+    background: rgba(0,0,0,0.6);
+    padding: 20px;
+    border-radius: 15px;
+    width: 300px;
+    margin: auto;
+    box-shadow: 0 0 15px red;
+    text-align: left;
+}
+
+.profile-form input, .profile-form select, .profile-form button {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0;
+    border-radius: 8px;
+    border: none;
+}
+
+.profile-form button {
+    background: gold;
+    color: black;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.profile-form button:hover {
+    background: red;
+    color: white;
+}
+
+
+
+
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <div class="navbar">
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#new_release">New Release</a>
+        <a href="#profile">My Profile</a>
+    </div>
+
+    <!-- Spacer to prevent content from hiding behind navbar -->
+    <div class="spacer"></div>
+
+    <!-- Sections -->
+    <section id="home">
+        <h2>Home Section</h2>
+        <marquee behavior="scroll" direction="left">🎬 Welcome to Movie World | Now Showing: Action • Drama • Sci-Fi • Adventure • Horror 🎬</marquee>
+        <img src="agaklaen.webp" alt="Movie Poster">
+		<img src="bigmouth.webp" alt="Movie Poster">
+		<img src="love.png" alt="Movie Poster">
+		<img src="chinaposter.jpg" alt="Movie Poster">
+		
+		<form><center> <label>Search:</label><br>
+        <input type="text" placeholder="Enter movie name"><br><br></center>
+		<button type="submit">Enter</button></form>
+    </section>
+
+    <section id="about">
+        <h2>About Section</h2>
+        <p>This page is designed with a <b>movie theme</b>. Enjoy posters, trailers, and cinematic vibes!</p>
+		<img src="anime.jpg" alt="Movie Poster">
+		<img src="kkn.webp" alt="Movie Poster">
+		<img src="blkorea.jpg" alt="Movie Poster">
+		<img src="dilan.webp" alt="Movie Poster">
+		<img src="koreaextremejob.jpg" alt="Movie Poster">
+		<img src="midnightkorea.jpg" alt="Movie Poster">
+		<img src="sajakorea.webp" alt="Movie Poster">
+		<img src="posterindo1.jpg" alt="Movie Poster">
+    </section>
+
+    <section id="services">
+    <h2>Services Section</h2>
+    <p>Watch some of our selected trailers and movie clips below </p>
+    
+    <div class="video-grid">
+        <!-- Video 1 -->
+        <video controls>
+            <source src="sijjin.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+
+        <!-- Video 2 -->
+        <video controls>
+            <source src="traintobusan.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+
+        <!-- Video 3 -->
+        <video controls>
+            <source src="demon.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+
+        <!-- Video 4 -->
+        <video controls>
+            <source src="titik.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+</section>
+
+
+    <section id="reviews">
+    <h2>Reviews Section</h2>
+    <p>Contact us for movie reviews, recommendations, and collaborations. </p>
+
+    <div class="review-grid">
+        <!-- Review 1 -->
+        <div class="review-card">
+             <img src="abo1.webp" alt="ABO Desire">
+            <p><b>ABO Desire (2025)</b><br>⭐⭐ 9/10 – An Alpha CEO and a mysterious Enigma who pretends to be an Omega intern. The show mixes romance, power struggles, and Omegaverse themes like pheromones, hierarchy, and male pregnancy.</p>
+        </div>
+
+        <!-- Review 2 -->
+        <div class="review-card">
+            <img src="rl2.jpg" alt="Revenged Love">
+            <p><b>Revenged Love (2025)</b><br>⭐⭐⭐ 10/10 – Wu Suowei, who wants revenge on his ex-girlfriend by seducing her rich new boyfriend, Chi Cheng. But as their plan unfolds, fake intentions turn into real love, leading to a passionate enemies-to-lovers romance.</p>
+        </div>
+
+        <!-- Review 3 -->
+        <div class="review-card">
+            <img src="sumala.jpg" alt="Sumala">
+            <p><b>Sumala (2024)</b><br>⭐⭐ 9.5/10 – An Indonesian horror about a mother’s devil pact and the vengeful spirit of her dead daughter haunting a village.</p>
+        </div>
+
+        <!-- Review 4 -->
+        <div class="review-card">
+            <img src="sewudino.webp" alt="Sewu Dino">
+            <p><b>Sewu Dino (2023)</b><br>⭐ 8.5/10 – A young woman trapped in a terrifying thousand-day ritual to care for a cursed girl.p>
+        </div>
+    </div>
+</section>
+
+
+   <section id="new_release">
+    <h2>Up Coming</h2>
+    <p>Find the latest information about cinema and upcoming blockbusters. 🍿</p>
+
+    <div class="info-grid">
+        <!-- Movie 1 -->
+        <div class="info-card">
+            <img src="regonyowo.jpg" alt="regonyowo">
+            <p><b>Rego Nyowo</b><br>👻 Release: August 2025<br>A young student and her brother move into a 
+			seemingly friendly, affordable boarding house in Malang—but soon discover that the true price isn’t money, it’s their lives.</p>
+        </div>
+
+        <!-- Movie 2 -->
+        <div class="info-card">
+            <img src="shadow.jpg" alt="The Shadow's Edge">
+            <p><b>The Shadow's Edge</b><br>💥 Release: August 2025<br>A gritty action-thriller featuring Jackie Chan as a retired tracking expert 
+			who is pulled back into service to help Macau’s police chase down
+			a cunning crew of high-tech thieves led by the elusive "Wolf King"—sparking a tense, high-stakes game of cat and mouse.</p>
+        </div>
+
+        <!-- Movie 3 -->
+        <div class="info-card">
+            <img src="kanibal.jpg" alt="Labinak">
+            <p><b>Labinak</b><br>😈 Release: August 2025<br>An Indonesian horror where a mother discovers her daughter’s elite new school hides a terrifying cannibal cult.</p>
+        </div>
+
+        <!-- Movie 4 -->
+        <div class="info-card">
+            <img src="zombie.png" alt="Zombie">
+            <p><b>My Daughter is a Zombie</b><br>🧟‍♂️ Release: August 2025<br>A South Korean zombie comedy-drama where 
+			a devoted father—an expert animal trainer—goes 
+			to extreme lengths to protect and even "tame" his teenage daughter after she’s infected by a zombie virus.</p>
+        </div>
+    </div>
+</section>
+
+
+   <section id="profile">
+    <h2>My Profile</h2>
+    <p>Your movie profile and preferences go here 🎥🍿</p>
+
+    <form class="profile-form">
+        <label>Name:</label><br>
+        <input type="text" placeholder="Enter your name"><br><br>
+
+        <label>Favorite Movie Genre:</label><br>
+        <select>
+            <option>Action</option>
+            <option>Comedy</option>
+            <option>Drama</option>
+            <option>Horror</option>
+            <option>Sci-Fi</option>
+        </select><br><br>
+
+        <label>Favorite Movie:</label><br>
+        <input type="text" placeholder="Enter your favorite movie"><br><br>
+
+        <label>How often do you watch movies?</label><br>
+        <input type="radio" name="frequency"> Daily  
+        <input type="radio" name="frequency"> Weekly  
+        <input type="radio" name="frequency"> Monthly<br><br>
+
+        <button type="submit">Save My Profile</button>
+    </form>
+</section>
+
+
+
+</body>
+</html>
